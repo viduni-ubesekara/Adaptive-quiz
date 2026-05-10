@@ -1,0 +1,10 @@
+# Extra deps for running `../ml-service/main.py` with the same interpreter as the STEM API.
+# Install (from `backend`): pip install -r requirements.txt -r requirements-ml.txt
+# Then start ML side: cd ../ml-service && ../backend/.venv/Scripts/python -m uvicorn main:app --port 8000
+scikit-learn>=1.3.0
+pandas>=2.0.0
+joblib>=1.3.0
+transformers>=4.40.0
+pdfplumber>=0.11.0
+sentencepiece>=0.2.0
+protobuf>=4.0.0
